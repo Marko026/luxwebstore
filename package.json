@@ -22,7 +22,7 @@
   "dependencies": {
     "@better-auth/infra": "^0.4.19",
     "@neondatabase/serverless": "^1.2.0",
-    "better-auth": "^1.7.9",
+    "better-auth": "^1.7.31",
     "drizzle-orm": "^0.45.4",
     "next": "16.4.1",
     "react": "19.3.0",
